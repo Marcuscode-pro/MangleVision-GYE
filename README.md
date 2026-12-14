@@ -44,7 +44,7 @@ streamlit run app.py
 
 | Indicador | Valor |
 |---|---|
-| Commits totales | 19 |
+| Commits totales | 22 |
 | Issues/PRs fusionados | 1/1 |
 | Cobertura de pruebas | No aplica (sin pruebas automatizadas) |
 | Última actualización | 2026-12-14 |
